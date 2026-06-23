@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Author: Marc B -->
+    <!-- Simple Math Quiz Game -->
+    <!-- Created using Github's Co-pilot/ChatGPT-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="quiz-container">
+        <div id="score">Score: 0/10</div>
+        <div id="difficulty-selection">
+            <h1>Math Quiz</h1>
+            <button onclick="startQuiz('beginner')">Beginner</button>
+            <button onclick="startQuiz('intermediate')">Intermediate</button>
+            <button onclick="startQuiz('advanced')">Advanced</button>
+        </div>
+        <div id="quiz" style="display: none;">
+            <h2 id="question"></h2>
+            <input type="number" id="answer" placeholder="Your answer">
+            <button onclick="submitAnswer()">Submit</button>
+            <p id="feedback"></p>
+            <button id="next-btn" onclick="nextQuestion()" style="display: none;">Next</button>
+        </div>
+        <div id="result" style="display: none;">
+            <h2 id="final-score"></h2>
+            <button onclick="tryAgain()">Try Again</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
